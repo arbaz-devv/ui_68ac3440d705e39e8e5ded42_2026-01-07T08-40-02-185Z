@@ -1,0 +1,6 @@
+# Terraform state files - stored in S3
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.d/
